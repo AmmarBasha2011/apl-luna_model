@@ -1,0 +1,20 @@
+{
+  "name": "luna_model",
+  "package": "luna-model",
+  "version": "1.0.0",
+  "title": "مكتبة luna_model للغة APL",
+  "description": "مكتبة luna_model للغة APL. كلمات عربية للغة APL تلف حزمة luna_model.",
+  "entry": "luna_model_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "luna-model"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "luna_model"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-luna_model"
+}
